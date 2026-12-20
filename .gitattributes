@@ -1,2 +1,7 @@
 * text=auto
 *.exe binary
+*.nupkg binary
+# assinados: os bytes servidos precisam ser exatamente os assinados
+releases.*.json binary
+*.sig binary
+RELEASES binary
